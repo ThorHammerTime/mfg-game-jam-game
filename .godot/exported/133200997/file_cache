@@ -1,0 +1,11 @@
+res://scenes/enemy.tscn::e14c4fe7621613c9fce848e373188b68::1797188086::res://.godot/exported/133200997/export-a930820ec0ab16db6719aff4daa500f9-enemy.scn
+res://scenes/enemy_bullet.tscn::b8562f232cd929d1963129713c7fbfa5::1797178029::res://.godot/exported/133200997/export-f713053f834f32e17a15d73d96ac4bb3-enemy_bullet.scn
+res://scenes/game.tscn::cd5fcd37960dc31d8cf3734b217c8c04::1797188096::res://.godot/exported/133200997/export-c2a7af834e91ff64325daddf58e45dc0-game.scn
+res://scenes/gnome.tscn::ae8ffff240671ffdcb25b6ba6b5d65c1::1797180407::res://.godot/exported/133200997/export-c436ddac2cd2f9b8f1fd5405a8da87d5-gnome.scn
+res://scenes/gun.tscn::55880c8b509a4b53cfa863af2a18d69f::1797188094::res://.godot/exported/133200997/export-e8b70ebe6a89c3504564097573c2ce26-gun.scn
+res://scenes/player.tscn::213bdf31dbafcc12ab6895be5d95174c::1797187907::res://.godot/exported/133200997/export-234fb6894ec6226e856ab7f825500d3d-player.scn
+res://scenes/player_bullet.tscn::9d3d57f3801a932d27aec60a2d81a307::1797118070::res://.godot/exported/133200997/export-c47a30adb5d346d7dd0fa48d1be0fcd0-player_bullet.scn
+res://upgrades/add_health.tres::3f03caaf4ff4c0b4c1a12b65c509e054::1796938455::res://.godot/exported/133200997/export-94694ac097b9e1d2794516e6a27efbeb-add_health.res
+res://upgrades/add_range.tres::f4691b31ca9a03084f46d8ae66a41010::1796938971::res://.godot/exported/133200997/export-677b01afb0c24b0856837753513f8fc2-add_range.res
+res://upgrades/machine_gun.tres::e88dedc98aa8b9c30ebfba8ef99b71da::1797118908::res://.godot/exported/133200997/export-3499e8014e56d93cd1e45359600b6c8e-machine_gun.res
+res://upgrades/upgrade_uncommon.tres::545107ef7b1f1b9f13ff367a5b7b6aa2::1796938494::res://.godot/exported/133200997/export-39f2c56919d847e882e54640e1a767c8-upgrade_uncommon.res

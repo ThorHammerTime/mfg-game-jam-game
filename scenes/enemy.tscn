@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://br2pob6y0yas6"]
+
+[ext_resource type="Texture2D" uid="uid://sdql8j078eb8" path="res://icon.svg" id="1_7p1mj"]
+[ext_resource type="Script" uid="uid://dc0ug0k62jvf4" path="res://scripts/enemy.gd" id="1_md0e3"]
+[ext_resource type="Texture2D" uid="uid://cypevpnhpkrts" path="res://resources/sprites/Enemy MFG.png" id="2_4ra3w"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5uy6h"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(0, 0, 259, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4w8v"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(259, 0, 259, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwavj"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(518, 0, 259, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nenq2"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(777, 0, 259, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_md484"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5uy6h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4w8v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xwavj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nenq2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7p1mj"]
+radius = 40.0
+
+[sub_resource type="Animation" id="Animation_md0e3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_4ra3w"]
+resource_name = "damage"
+length = 0.25366026
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25366026),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5uy6h"]
+_data = {
+&"RESET": SubResource("Animation_md0e3"),
+&"damage": SubResource("Animation_4ra3w")
+}
+
+[node name="Enemy" type="Area2D" unique_id=2050972970 groups=["Enemy"]]
+script = ExtResource("1_md0e3")
+spawn_point_count = 3
+radius = 200
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=844169131]
+scale = Vector2(0.315, 0.315)
+sprite_frames = SubResource("SpriteFrames_md484")
+autoplay = "default"
+frame_progress = 0.7817437
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=87153687]
+shape = SubResource("CircleShape2D_7p1mj")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2145485494]
+libraries/ = SubResource("AnimationLibrary_5uy6h")
+
+[node name="Shoot_Timer" type="Timer" parent="." unique_id=781030939]
+autostart = true
+
+[node name="Rotater" type="Sprite2D" parent="." unique_id=201506786]
+visible = false
+position = Vector2(1.4305115e-06, -1.4305115e-06)
+scale = Vector2(0.37499997, 0.37499997)
+texture = ExtResource("1_7p1mj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Shoot_Timer" to="." method="_on_shoot_timer_timeout"]

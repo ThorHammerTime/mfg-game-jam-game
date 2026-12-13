@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://dd2mxiuuw2b1n"]
+
+[ext_resource type="Script" uid="uid://bmig18be4sj5h" path="res://scripts/gun.gd" id="1_og67c"]
+[ext_resource type="Texture2D" uid="uid://bfkhhf5xmxyn6" path="res://resources/sprites/Gun MFG.png" id="2_gp1hk"]
+[ext_resource type="Texture2D" uid="uid://odbbol1wcmel" path="res://resources/sprites/MFG crosshair.png" id="3_gp1hk"]
+
+[sub_resource type="Animation" id="Animation_gp1hk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_qd4js"]
+resource_name = "idle"
+length = 1.998
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.999, 1.998),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 3.1415927, 6.2831855]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6b133"]
+_data = {
+&"RESET": SubResource("Animation_gp1hk"),
+&"idle": SubResource("Animation_qd4js")
+}
+
+[node name="Gun" type="Node2D" unique_id=121790696]
+script = ExtResource("1_og67c")
+
+[node name="GunSprite" type="Sprite2D" parent="." unique_id=706628401]
+position = Vector2(47, -7)
+scale = Vector2(1.505, 1.505)
+texture = ExtResource("2_gp1hk")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1539717896]
+position = Vector2(107, -18)
+
+[node name="Sprite2D" type="Sprite2D" parent="Marker2D" unique_id=689292809]
+self_modulate = Color(1, 1, 1, 0.58431375)
+texture_filter = 1
+position = Vector2(381.00003, 10)
+scale = Vector2(0.745, 0.745)
+texture = ExtResource("3_gp1hk")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1605634663]
+libraries/ = SubResource("AnimationLibrary_6b133")
+autoplay = &"idle"

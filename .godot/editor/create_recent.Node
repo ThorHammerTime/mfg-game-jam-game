@@ -1,0 +1,14 @@
+Label
+Sprite2D
+Control
+AnimatedSprite2D
+TileMap
+Node2D
+AnimationPlayer
+Area2D
+Button
+CollisionShape2D
+StaticBody2D
+Timer
+RigidBody2D
+Container

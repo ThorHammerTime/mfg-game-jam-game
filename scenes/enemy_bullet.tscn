@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cuqaf7fv0f5df"]
+
+[ext_resource type="Script" uid="uid://c3p7nyjcv5txi" path="res://scripts/enemy_bullet.gd" id="1_qx7rs"]
+[ext_resource type="Texture2D" uid="uid://sdql8j078eb8" path="res://icon.svg" id="2_38r62"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y25gk"]
+radius = 16.0
+
+[node name="PlayerBullet" type="Node2D" unique_id=1272691284 groups=["Bullet"]]
+script = ExtResource("1_qx7rs")
+time = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1584652810]
+position = Vector2(-2.3841858e-07, 2.3841858e-07)
+scale = Vector2(0.24999999, 0.24999999)
+texture = ExtResource("2_38r62")
+
+[node name="Timer" type="Timer" parent="." unique_id=1078510108]
+one_shot = true
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=875724782 groups=["Bullet"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=143292423]
+shape = SubResource("CircleShape2D_y25gk")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

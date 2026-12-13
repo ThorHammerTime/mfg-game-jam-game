@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="RandomUpgrade" format=3 uid="uid://d2xw8ou024tvm"]
+
+[ext_resource type="Script" uid="uid://dtckbxvphp2fp" path="res://scripts/random_upgrades.gd" id="1_r6j1q"]
+
+[resource]
+script = ExtResource("1_r6j1q")
+value = "Uncommon"
+rarity = "Uncommon"
+pick_chance = 5
+metadata/_custom_type_script = "uid://dtckbxvphp2fp"

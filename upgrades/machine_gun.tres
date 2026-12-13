@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RandomUpgrade" format=3 uid="uid://b4nlapmrq8n83"]
+
+[ext_resource type="Script" uid="uid://dtckbxvphp2fp" path="res://scripts/random_upgrades.gd" id="1_44kxl"]
+
+[resource]
+script = ExtResource("1_44kxl")
+value = "Machine Gun"
+rarity = "Rare"
+metadata/_custom_type_script = "uid://dtckbxvphp2fp"

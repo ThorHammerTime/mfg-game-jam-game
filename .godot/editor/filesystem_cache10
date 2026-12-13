@@ -1,0 +1,45 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1797188203
+export_presets.cfg::TextFile::-1::1797181385::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::1270585182717724091::1796573006::1796573016::1::::<><><>0<>0<>0c077f05cb3820989338585bb8142707<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://resources/::1796846913
+Matcha Mint.otf::FontFile::8629542292508687643::1796846913::1796846885::1::::<><><>0<>0<>f72e1d4427964a6b8f65a111b0a0abc6<>res://.godot/imported/Matcha Mint.otf-51a3e4b60f4f5a59d34676bf9b85bfad.fontdata::
+::res://resources/music/::1796573127
+::res://resources/sprites/::1797180433
+Enemy MFG.png::CompressedTexture2D::6488620458924160572::1797180432::1797180433::1::::<><><>0<>0<>5efbdc65fa29d80b75e53a020fe8ef39<>res://.godot/imported/Enemy MFG.png-816ad05031d65cd83576a1c2796d4733.ctex::
+Gnome MFG.png::CompressedTexture2D::1598074663522246633::1797180369::1797180370::1::::<><><>0<>0<>7774f43b78f49cb50d8c890329ae3416<>res://.godot/imported/Gnome MFG.png-8c57d150e709197ea9364c4eb0ad31e0.ctex::
+Grass MFG.png::CompressedTexture2D::3420893081324793021::1797180163::1797180164::1::::<><><>0<>0<>95757a9fd5b866b491d39483c4ae08f6<>res://.godot/imported/Grass MFG.png-3c51c0dae7ca6f83a78049335c6ab1f1.ctex::
+Gun MFG.png::CompressedTexture2D::2758446508953426449::1797178755::1797178756::1::::<><><>0<>0<>389075f03cbb466e2141cc8d05e87a22<>res://.godot/imported/Gun MFG.png-bc89422c42261b8d41fa6e1c54ceb410.ctex::
+MFG crosshair.png::CompressedTexture2D::988900200511867699::1797178499::1797178500::1::::<><><>0<>0<>5814c000828f42bc901c6ef06c2f904b<>res://.godot/imported/MFG crosshair.png-003354763b6c9939f9331f58178131b4.ctex::
+MFG heart.png::CompressedTexture2D::4119494474965204254::1797178274::1797178275::1::::<><><>0<>0<>c408bf39f55722ae53aad52e4e7e9f81<>res://.godot/imported/MFG heart.png-9a4c7f27bf5f242cadde36a4e0e430e3.ctex::
+Player MFG.png::CompressedTexture2D::5202536413058691282::1797179440::1797179440::1::::<><><>0<>0<>e5156c8164f73de782949f0c48d4504f<>res://.godot/imported/Player MFG.png-485de921a59928af752c938e042b6493.ctex::
+white.jpg::CompressedTexture2D::1315949219931549425::1796760485::1796760486::1::::<><><>0<>0<>d31764ad86977489adc35973142af5e2<>res://.godot/imported/white.jpg-704c6f7188d74010f008a09cc6e6966a.ctex::
+::res://resources/sprites/fences/::1797178965
+Fence_Corner MFG.png::CompressedTexture2D::5298698723881352247::1797178942::1797178957::1::::<><><>0<>0<>fd7762f659795bca3b2bccb8c054670f<>res://.godot/imported/Fence_Corner MFG.png-965f364268bc9b96c9bd7a1b1c75b4fb.ctex::
+Fence_Left MFG.png::CompressedTexture2D::7037829241030441930::1797178932::1797178960::1::::<><><>0<>0<>1c180c25f0d817b541576ff95776e04b<>res://.godot/imported/Fence_Left MFG.png-5e1193a4fcdabee16bd9cb279a52e961.ctex::
+Fence_Right MFG.png::CompressedTexture2D::6254945510469288342::1797178935::1797178962::1::::<><><>0<>0<>5a6a2546fdaf9b05eae0ecb6ed857768<>res://.godot/imported/Fence_Right MFG.png-6eb4f5f0a17c5e822df08e75db5089ad.ctex::
+Fence_Straight MFG.png::CompressedTexture2D::1129229375052099991::1797178938::1797178965::1::::<><><>0<>0<>7d8ec19537190345b7bddeff8d5baf9c<>res://.godot/imported/Fence_Straight MFG.png-071aacb9ab7dfab10415eba92312481d.ctex::
+::res://scenes/::1797188096
+enemy.tscn::PackedScene::3636305082442520595::1797188086::0::1::::<><><>0<>0<><>::uid://sdql8j078eb8::::res://icon.svg<>uid://dc0ug0k62jvf4::::res://scripts/enemy.gd<>uid://cypevpnhpkrts::::res://resources/sprites/Enemy MFG.png
+enemy_bullet.tscn::PackedScene::6209658902640340987::1797178029::0::1::::<><><>0<>0<><>::uid://c3p7nyjcv5txi::::res://scripts/enemy_bullet.gd<>uid://sdql8j078eb8::::res://icon.svg
+game.tscn::PackedScene::8321032181835842902::1797188096::0::1::::<><><>0<>0<><>::uid://dfx1w7ax3t1mx::::res://scripts/game.gd<>uid://bg4jkjedqauj6::::res://scenes/player.tscn<>uid://s0pqybtyyapt::::res://resources/sprites/white.jpg<>uid://br2pob6y0yas6::::res://scenes/enemy.tscn<>uid://sdql8j078eb8::::res://icon.svg<>uid://blle03hdlc1mf::::res://scenes/gnome.tscn<>uid://cvd7bk0aevk3o::::res://resources/sprites/fences/Fence_Right MFG.png<>uid://c7jgawm6sebbe::::res://resources/sprites/fences/Fence_Left MFG.png<>uid://qdaiix8kdi76::::res://resources/sprites/fences/Fence_Straight MFG.png<>uid://bo0duyj8vg58d::::res://resources/sprites/Grass MFG.png<>uid://du7hkhxkbtrff::::res://resources/Matcha Mint.otf
+gnome.tscn::PackedScene::3181495113443353061::1797180407::0::1::::<><><>0<>0<><>::uid://d4gp00n2jh63p::::res://scripts/gnome.gd<>uid://w1eb586usxin::::res://resources/sprites/Gnome MFG.png
+gun.tscn::PackedScene::7426336910548085053::1797188094::0::1::::<><><>0<>0<><>::uid://bmig18be4sj5h::::res://scripts/gun.gd<>uid://bfkhhf5xmxyn6::::res://resources/sprites/Gun MFG.png<>uid://odbbol1wcmel::::res://resources/sprites/MFG crosshair.png
+player.tscn::PackedScene::2867985490310056065::1797187907::0::1::::<><><>0<>0<><>::uid://c6ixkmasqcub0::::res://scripts/player.gd<>uid://dd2mxiuuw2b1n::::res://scenes/gun.tscn<>uid://d2svdpbo5u08i::::res://scripts/random_picker.gd<>uid://3arjwijtp3iy::::res://upgrades/add_health.tres<>uid://mt708ntk2ihp::::res://upgrades/add_range.tres<>uid://cgefaq50h61gw::::res://resources/sprites/Player MFG.png<>uid://d2xw8ou024tvm::::res://upgrades/upgrade_uncommon.tres<>uid://s0pqybtyyapt::::res://resources/sprites/white.jpg<>uid://b4nlapmrq8n83::::res://upgrades/machine_gun.tres<>uid://du7hkhxkbtrff::::res://resources/Matcha Mint.otf<>uid://byxrqb14w4j5w::::res://resources/sprites/MFG heart.png
+player_bullet.tscn::PackedScene::1785962690434285851::1797118070::0::1::::<><><>0<>0<><>::uid://s0cptqaijoql::::res://scripts/bullet.gd<>uid://sdql8j078eb8::::res://icon.svg
+::res://scripts/::1797187827
+bullet.gd::GDScript::1315157872901768235::1797117666::0::1::::<>Node2D<><>0<>0<><>::
+button_1.gd::GDScript::8348091557640722163::1796937781::0::1::::<>Button<><>0<>0<><>::
+enemy.gd::GDScript::7352475566802376179::1797187827::0::1::::<>Node2D<><>0<>0<><>::
+enemy_bullet.gd::GDScript::6771062089235074978::1796595815::0::1::::<>Node2D<><>0<>0<><>::
+game.gd::GDScript::7559306568721089743::1797180937::0::1::::<>Node2D<><>0<>0<><>::
+gnome.gd::GDScript::9208081517251026731::1797180340::0::1::::<>Area2D<><>0<>0<><>::
+gun.gd::GDScript::3245614297016667463::1797180112::0::1::::<>Node2D<><>0<>0<><>::
+player.gd::GDScript::6966625522089884379::1797179766::0::1::::<>CharacterBody2D<><>0<>0<><>::
+random_picker.gd::GDScript::9092800833181122638::1796759671::0::1::::random_picker<>Node2D<><>0<>0<><>::
+random_upgrades.gd::GDScript::8497589032601060269::1796761328::0::1::::RandomUpgrade<>Resource<><>0<>0<><>::
+::res://upgrades/::1797118908
+add_health.tres::Resource/RandomUpgrade::1966337051194150624::1796938455::0::1::::<><><>0<>0<><>::uid://dtckbxvphp2fp::::res://scripts/random_upgrades.gd
+add_range.tres::Resource/RandomUpgrade::883478643830392885::1796938971::0::1::::<><><>0<>0<><>::uid://dtckbxvphp2fp::::res://scripts/random_upgrades.gd
+machine_gun.tres::Resource/RandomUpgrade::4449402754102250330::1797118908::0::1::::<><><>0<>0<><>::uid://dtckbxvphp2fp::::res://scripts/random_upgrades.gd
+upgrade_uncommon.tres::Resource/RandomUpgrade::9103236990085395674::1796938494::0::1::::<><><>0<>0<><>::uid://dtckbxvphp2fp::::res://scripts/random_upgrades.gd
